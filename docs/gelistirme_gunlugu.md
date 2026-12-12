@@ -292,3 +292,4 @@ Her çalışma gününde yapılanlar, alınan kararlar ve test sonuçları. Rapo
 - Yerelde canlı ortam ayarıyla denendi: liste, ilan detayı ve fiyat kontrolü 8080 portunda tek adresten çalıştı.
 - 3 yeni test (API ve arayüz tek adresten, klasör dışına erişim engeli, arayüz yoksa açıklayıcı mesaj).
 - Canlıya alındı (13 Aralık 2026): https://adil-kira.onrender.com — Render ücretsiz planı, Docker; ilk kurulum 1 dk 11 sn. Canlıda sağlık kontrolü, ilan listesi, ilan detayı ve /tahmin uç noktası doğrulandı.
+- Rapora 8.4 "Canlı ortam" alt bölümü eklendi; rapor ve slaytlardaki test sayısı 140'a (123 pytest + 17 Vitest) güncellendi; kapanış, arayüz ve test slaytlarına canlı adres eklendi.
