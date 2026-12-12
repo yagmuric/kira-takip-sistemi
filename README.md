@@ -5,6 +5,7 @@
 **Tür:** Bitirme Projesi (2 dönem)
 **Pilot bölge:** Çanakkale (+ İstanbul)
 **Durum:** 🚧 1. Dönem – Geliştirme aşamasında
+**Canlı demo:** https://adil-kira.onrender.com (ilanlar sentetiktir; ücretsiz sunucu boşta uyuduğu için ilk açılış ~1 dakika sürebilir)
 
 ---
 
