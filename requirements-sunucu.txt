@@ -1,0 +1,13 @@
+# Canlı ortam (yalnızca API'nin çalışması için gerekenler).
+# Sürümler model dosyasının (models/kira_modeli.joblib) üretildiği ortamla aynı tutulur;
+# scikit-learn sürümü değişirse kayıtlı model yüklenemeyebilir.
+fastapi==0.166.0
+starlette==1.10.0
+uvicorn[standard]==0.56.0
+pydantic==2.14.4
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+threadpoolctl==3.8.0

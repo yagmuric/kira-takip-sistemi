@@ -1,0 +1,17 @@
+{
+  "model": "Doğrusal regresyon (log, Huber)",
+  "egitim_tarihi": "2026-12-09",
+  "egitim_ilan_sayisi": 4000,
+  "test_metrikleri": {
+    "MAPE_adil": 6.4358,
+    "MAE_adil": 2521.4584,
+    "sapma_adil": 2.6708,
+    "MAPE_ilan": 9.7976,
+    "R2_log_adil": 0.9829,
+    "kesinlik": 0.7978,
+    "duyarlilik": 0.8743,
+    "F1": 0.8343,
+    "sinif_dogrulugu": 0.8225
+  },
+  "ozellik_modulu": "ml.ozellikler.ozellik_hazirla"
+}

@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node / frontend
+node_modules/
+dist/
+
+# Üretilen veri (yeniden üretilebilir). Canlı ortamın ihtiyaç duyduğu sentetik veri ve
+# eğitilmiş model depoda tutulur (küçük dosyalar; sunucu bunlarla açılır).
+data/processed/*
+!data/processed/sentetik_ilanlar.csv
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Uygulama veritabanı (kaynak veriden yeniden üretilir)
+data/kira.db
+
+# Kopyalanan ilan metinleri (satıcı adı/telefon içerebilir, paylaşılmaz)
+data/raw/ilan_metinleri.txt

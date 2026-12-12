@@ -1,0 +1,10 @@
+.venv/
+**/__pycache__/
+**/node_modules/
+frontend/dist/
+.pytest_cache/
+data/kira.db
+data/raw/
+docs/
+tests/
+.vscode/

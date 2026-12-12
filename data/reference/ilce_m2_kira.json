@@ -1,0 +1,64 @@
+{
+  "kaynak": "Emlakjet Kira Endeksi - https://www.emlakjet.com/emlak-piyasasi/kiralik-konut",
+  "tarih": "2026-11",
+  "birim": "TL/m2 (aylık, kiralık konut ortalaması)",
+  "iller": {
+    "Çanakkale": {
+      "il_ortalama_m2": 309,
+      "ilceler": {
+        "Gökçeada": 418,
+        "Merkez": 342,
+        "Ayvacık": 303,
+        "Eceabat": 283,
+        "Gelibolu": 280,
+        "Bayramiç": 249,
+        "Lapseki": 240,
+        "Biga": 217,
+        "Çan": 205
+      }
+    },
+    "İstanbul": {
+      "il_ortalama_m2": 471,
+      "ilceler": {
+        "Bakırköy": 835,
+        "Zeytinburnu": 813,
+        "Kadıköy": 768,
+        "Sarıyer": 757,
+        "Beşiktaş": 755,
+        "Beyoğlu": 678,
+        "Şişli": 616,
+        "Ataşehir": 597,
+        "Eyüpsultan": 584,
+        "Üsküdar": 569,
+        "Bahçelievler": 563,
+        "Maltepe": 558,
+        "Kartal": 542,
+        "Küçükçekmece": 537,
+        "Kağıthane": 520,
+        "Güngören": 509,
+        "Fatih": 509,
+        "Ümraniye": 483,
+        "Bayrampaşa": 471,
+        "Bağcılar": 465,
+        "Başakşehir": 462,
+        "Beykoz": 462,
+        "Şile": 458,
+        "Tuzla": 433,
+        "Pendik": 432,
+        "Çekmeköy": 431,
+        "Gaziosmanpaşa": 421,
+        "Avcılar": 419,
+        "Esenler": 409,
+        "Beylikdüzü": 384,
+        "Büyükçekmece": 380,
+        "Sancaktepe": 376,
+        "Çatalca": 373,
+        "Sultangazi": 347,
+        "Arnavutköy": 324,
+        "Esenyurt": 320,
+        "Sultanbeyli": 320,
+        "Silivri": 302
+      }
+    }
+  }
+}

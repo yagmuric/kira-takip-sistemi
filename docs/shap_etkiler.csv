@@ -1,0 +1,19 @@
+﻿ozellik,karsilastirma,gercek_yuzde,eda_naif_yuzde,"Doğrusal regresyon (log, Huber)",LightGBM (medyan kaybı),"Doğrusal regresyon (log, Huber) hata (puan)",LightGBM (medyan kaybı) hata (puan)
+Asansör,var / yok,5.0,12.982,4.973,4.526,-0.027,-0.474
+Otopark,var / yok,4.0,8.724,4.09,3.779,0.09,-0.221
+Eşyalı,var / yok,15.0,16.433,14.276,13.024,-0.724,-1.976
+Site içi,var / yok,8.0,19.618,7.992,7.911,-0.008,-0.089
+Balkon,var / yok,2.0,-1.25,2.454,1.782,0.454,-0.218
+Ev tipi: Rezidans,/ Daire,25.0,48.431,23.976,27.033,-1.024,2.033
+Ev tipi: Müstakil Ev,/ zemin kat daire,1.064,-8.985,1.368,1.183,0.304,0.119
+Isıtma: Merkezi,/ Kombi,2.0,7.085,2.601,2.409,0.601,0.409
+Isıtma: Klima,/ Kombi,-7.0,-7.448,-6.77,-5.724,0.23,1.276
+Isıtma: Soba,/ Kombi,-15.0,-17.543,-15.96,-14.537,-0.96,0.463
+Bina yaşı 0–5,/ 11–20,10.0,13.852,8.972,9.625,-1.028,-0.375
+Bina yaşı 6–10,/ 11–20,4.0,5.983,4.066,4.993,0.066,0.993
+Bina yaşı 21–30,/ 11–20,-8.0,-9.163,-7.732,-7.048,0.268,0.952
+Bina yaşı 30+,/ 11–20,-15.0,-18.155,-16.192,-15.534,-1.192,-0.534
+Bodrum kat,/ 1. kat (apartman),-15.0,-16.771,-14.63,-12.78,0.37,2.22
+Zemin kat,/ 1. kat (apartman),-6.0,-11.334,-5.603,-4.521,0.397,1.479
+En üst kat,/ 1. kat (apartman),-3.0,-2.5,-2.756,-1.9,0.244,1.1
+Brüt m² +%10,oda sayısı sabit,8.957,,8.954,7.695,-0.003,-1.262

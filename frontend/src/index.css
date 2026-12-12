@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+/* Renk sistemi
+   - marka: mavi (bağlantılar, birincil düğmeler)
+   - durum: yeşil / sarı / kırmızı yalnızca fiyat uyarısı için ayrılmıştır ve her zaman
+     simge + metinle birlikte kullanılır (renk tek başına anlam taşımaz)
+   - artı / eksi: açıklama grafiğinde fiyatı artıran (mavi) ve azaltan (kırmızı) katkılar */
+@theme {
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --color-zemin: #f7f8fa;
+  --color-yuzey: #ffffff;
+  --color-cizgi: #e4e7ec;
+  --color-metin: #191919;
+  --color-metin-ikincil: #5f6368;
+
+  --color-marka: #1b64be;
+  --color-marka-acik: #e8f1fc;
+  --color-marka-koyu: #154f97;
+
+  --color-uygun: #0a8f1e;
+  --color-uygun-zemin: #e7f6ea;
+  --color-biraz: #8a5a00;
+  --color-biraz-zemin: #fff4d6;
+  --color-biraz-isaret: #fbb315;
+  --color-yuksek: #b42324;
+  --color-yuksek-zemin: #fdecec;
+
+  --color-arti: #257de0;
+  --color-eksi: #dc3c3d;
+  --color-notr: #8a8a8a;
+}
+
+@layer base {
+  html {
+    background: var(--color-zemin);
+    color: var(--color-metin);
+    -webkit-tap-highlight-color: transparent;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-marka);
+    outline-offset: 2px;
+  }
+  input[type="number"]::-webkit-inner-spin-button {
+    opacity: 0.4;
+  }
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}

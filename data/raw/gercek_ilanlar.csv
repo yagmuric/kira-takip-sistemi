@@ -1,0 +1,32 @@
+﻿ilan_id,il,ilce,ev_tipi,oda_sayisi,brut_m2,bina_yasi,bulundugu_kat,toplam_kat,asansor,otopark,esyali,site_icerisinde,balkon,isitma,kira,kaynak_site,ilan_tarihi
+1331733268,Çanakkale,Merkez,Daire,3+1,150,23,5,5,True,True,False,True,True,Merkezi,43000,sahibinden,2026-12-09
+1218222318,Çanakkale,Merkez,Daire,1+1,65,2,5,7,True,True,False,True,True,Merkezi,20000,sahibinden,2026-12-08
+1350076127,Çanakkale,Merkez,Daire,3+1,140,8,3,3,False,True,False,False,True,Kombi (Doğalgaz),39000,sahibinden,2026-12-08
+1355593771,Çanakkale,Lapseki,Daire,2+1,80,1,1,4,True,True,False,False,True,Kombi (Doğalgaz),23000,sahibinden,2026-12-07
+1314982436,Çanakkale,Merkez,Daire,2+1,70,33,2,4,False,False,False,False,False,Kombi (Doğalgaz),25000,sahibinden,2026-12-05
+1350659298,Çanakkale,Biga,Daire,1+1,55,0,3,3,False,True,False,False,True,Kombi (Doğalgaz),16000,sahibinden,2026-12-10
+1324601454,Çanakkale,Biga,Daire,2+1,120,23,2,6,True,True,False,True,True,Kombi (Doğalgaz),18500,sahibinden,2026-12-12
+1350818488,Çanakkale,Lapseki,Daire,2+1,90,8,2,4,True,True,False,False,True,Kombi (Doğalgaz),27000,sahibinden,2026-12-11
+1342736402,Çanakkale,Biga,Daire,2+1,100,3,1,3,False,False,False,False,True,Kombi (Doğalgaz),20000,sahibinden,2026-12-12
+1333868691,Çanakkale,Lapseki,Daire,1+1,50,0,2,4,True,True,False,False,True,Kombi (Doğalgaz),17000,sahibinden,2026-12-11
+1328260238,Çanakkale,Lapseki,Daire,1+0,35,28,2,5,False,True,True,False,False,Klima,20000,sahibinden,2026-12-11
+1339015714,Çanakkale,Lapseki,Daire,2+1,80,1,2,4,True,True,False,False,False,Kombi (Doğalgaz),15500,sahibinden,2026-12-11
+1310698591,Çanakkale,Merkez,Daire,1+1,65,8,3,4,True,True,False,False,True,Kombi (Doğalgaz),24000,sahibinden,2026-12-10
+1327358318,Çanakkale,Merkez,Daire,1+1,55,8,5,6,True,True,False,True,True,Kombi (Doğalgaz),21000,sahibinden,2026-12-10
+1355982512,Çanakkale,Merkez,Daire,2+1,100,8,2,4,True,True,True,False,True,Kombi (Doğalgaz),30000,sahibinden,2026-12-10
+1355901233,Çanakkale,Merkez,Daire,3+1,138,8,2,4,True,True,False,True,True,Kombi (Doğalgaz),45000,sahibinden,2026-12-09
+1351277661,Çanakkale,Biga,Daire,2+1,108,8,1,3,False,True,False,False,True,Kombi (Doğalgaz),25000,sahibinden,2026-12-04
+1345174782,Çanakkale,Gelibolu,Daire,1+1,75,13,2,4,False,True,True,False,True,Kombi (Doğalgaz),26850,sahibinden,2026-12-11
+1338016449,Çanakkale,Gelibolu,Daire,1+1,75,3,2,4,True,True,True,False,True,Kombi (Doğalgaz),27500,sahibinden,2026-12-09
+1356360089,Çanakkale,Gelibolu,Daire,1+1,70,13,0,6,True,True,True,True,True,Kombi (Doğalgaz),25000,sahibinden,2026-12-12
+1356284459,Çanakkale,Biga,Daire,1+1,55,8,0,3,True,False,True,False,True,Kombi (Doğalgaz),14500,sahibinden,2026-12-11
+1355286172,Çanakkale,Gelibolu,Daire,1+1,65,0,2,4,True,True,False,False,True,Kombi (Doğalgaz),20000,sahibinden,2026-12-05
+1355219077,Çanakkale,Çan,Daire,2+1,95,8,1,5,True,False,False,False,True,Kombi (Doğalgaz),25000,sahibinden,2026-12-05
+1355645606,Çanakkale,Biga,Daire,3+1,145,13,4,4,False,False,False,False,True,Kombi (Doğalgaz),26000,sahibinden,2026-12-08
+1347863077,Çanakkale,Merkez,Daire,3+1,120,28,0,4,False,False,False,False,False,Kombi (Doğalgaz),39000,sahibinden,2026-12-10
+1350820386,Çanakkale,Merkez,Daire,1+1,65,8,4,4,True,True,False,True,False,Merkezi,23500,sahibinden,2026-12-12
+1356290518,Çanakkale,Merkez,Daire,2+1,115,18,1,2,False,False,False,False,True,Kombi (Doğalgaz),33000,sahibinden,2026-12-12
+1356231203,Çanakkale,Merkez,Daire,2+1,90,13,2,3,False,False,True,False,True,Kombi (Doğalgaz),30000,sahibinden,2026-12-11
+1345967189,Çanakkale,Merkez,Daire,1+1,70,13,1,2,False,True,True,False,True,Kombi (Doğalgaz),30000,sahibinden,2026-12-11
+1356183761,Çanakkale,Merkez,Daire,2+1,80,13,3,3,False,True,True,False,True,Kombi (Doğalgaz),29000,sahibinden,2026-12-11
+1266277516,Çanakkale,Çan,Daire,2+1,100,8,2,5,True,False,True,False,True,Kombi (Doğalgaz),30000,sahibinden,2026-12-09
