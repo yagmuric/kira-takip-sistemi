@@ -11,6 +11,7 @@ EvTipi = Literal[tuple(config.EV_TIPLERI)]
 OdaSayisi = Literal[tuple(config.ODA_SAYILARI)]
 Isitma = Literal[tuple(config.ISITMA_TIPLERI)]
 UyariKodu = Literal["uygun", "biraz_yuksek", "yuksek"]
+Kaynak = Literal["gercek", "sentetik"]
 
 
 class IlanOzellikleri(BaseModel):
@@ -84,6 +85,7 @@ class TahminYaniti(Tahmin):
 class IlanOzet(IlanOzellikleri):
     ilan_id: int
     kira: int
+    kaynak: Kaynak = Field(description="gercek: elle derlenen gerçek ilan; sentetik: model geliştirme için üretilmiş örnek")
     tahmini_adil_kira: int
     uyari: Uyari
 
@@ -118,6 +120,7 @@ class Secenekler(BaseModel):
     kira_araligi: tuple[int, int]
     m2_araligi: tuple[int, int]
     uyari_esikleri: dict[str, float]
+    kaynak_sayilari: dict[str, int]
 
 
 class Saglik(BaseModel):
@@ -126,3 +129,4 @@ class Saglik(BaseModel):
     ilan_sayisi: int
     hata_payi_yuzde: float
     uyari_dagilimi: dict[str, int]
+    kaynak_dagilimi: dict[str, int]

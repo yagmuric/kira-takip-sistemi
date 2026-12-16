@@ -19,6 +19,7 @@ COPY ml/ ml/
 COPY models/ models/
 COPY data/reference/ data/reference/
 COPY data/processed/sentetik_ilanlar.csv data/processed/
+COPY data/raw/gercek_ilanlar.csv data/raw/
 COPY --from=arayuz /uygulama/frontend/dist frontend/dist
 EXPOSE 8080
 CMD ["sh", "-c", "uvicorn backend.sunucu:app --host 0.0.0.0 --port ${PORT:-8080}"]

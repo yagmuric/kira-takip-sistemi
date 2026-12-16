@@ -25,6 +25,41 @@ function Sayfalama({ sayfa, sayfaSayisi, git }) {
   );
 }
 
+/** Listedeki ilanların çoğunun sentetik olduğunu açıkça söyler; gerçek ilanlara tek tıkla geçirir. */
+function VeriNotu({ params, setParams, gercekSayisi }) {
+  const secili = params.getAll("kaynak");
+  const yalnizGercek = secili.length === 1 && secili[0] === "gercek";
+  const gercegeGec = () => {
+    const yeni = new URLSearchParams(params);
+    yeni.delete("kaynak");
+    yeni.delete("sayfa");
+    yeni.append("kaynak", "gercek");
+    setParams(yeni);
+  };
+  return (
+    <div className="mb-4 rounded-xl border border-marka/20 bg-marka-acik px-4 py-3 text-sm" role="note">
+      {yalnizGercek ? (
+        <p>
+          <strong>Gerçek ilanlar:</strong> Çanakkale'den elle derlenen {gercekSayisi} ilan. Model bu ilanları eğitimde
+          görmedi; buradaki tahminler modelin gerçek piyasadaki sınavıdır.
+        </p>
+      ) : (
+        <p>
+          Listedeki ilanların çoğu, modeli geliştirmek için üretilmiş <strong>örnek (sentetik)</strong> ilanlardır.
+          {gercekSayisi > 0 && (
+            <>
+              {" "}
+              <button type="button" onClick={gercegeGec} className="font-semibold text-marka hover:underline">
+                Çanakkale'den derlenen {gercekSayisi} gerçek ilanı göster →
+              </button>
+            </>
+          )}
+        </p>
+      )}
+    </div>
+  );
+}
+
 export default function IlanListesi() {
   const [params, setParams] = useSearchParams();
   const [cekmeceAcik, setCekmeceAcik] = useState(false);
@@ -119,6 +154,8 @@ export default function IlanListesi() {
             </select>
           </div>
         </div>
+
+        <VeriNotu params={params} setParams={setParams} gercekSayisi={secenekler.veri.kaynak_sayilari?.gercek ?? 0} />
 
         {ilanlar.hata && <HataKutusu hata={ilanlar.hata} yenidenDene={ilanlar.yenile} />}
 

@@ -11,6 +11,7 @@ VERI_KLASORU = PROJE_KOKU / "data"
 REFERANS_DOSYASI = VERI_KLASORU / "reference" / "ilce_m2_kira.json"
 SENTETIK_VERI_DOSYASI = VERI_KLASORU / "processed" / "sentetik_ilanlar.csv"
 GERCEK_VERI_SABLONU = VERI_KLASORU / "raw" / "gercek_ilanlar_sablon.csv"
+GERCEK_VERI_DOSYASI = VERI_KLASORU / "raw" / "gercek_ilanlar.csv"  # ml.ilan_ayristir çıktısı
 
 # --- Kategorik değerler ----------------------------------------------------
 EV_TIPLERI = ["Daire", "Müstakil Ev", "Rezidans"]

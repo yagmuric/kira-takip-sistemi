@@ -39,7 +39,7 @@ def ortam(tmp_path_factory):
     (klasor / "kira_modeli_bilgi.json").write_text(json.dumps({
         "model": "Doğrusal regresyon (log, Huber)", "egitim_tarihi": "test", "egitim_ilan_sayisi": 1500,
         "test_metrikleri": {"MAPE_adil": 6.5}}), encoding="utf-8")
-    ayarlar = Ayarlar(veritabani=klasor / "kira.db", model=model_yolu, kaynak_veri=veri_yolu)
+    ayarlar = Ayarlar(veritabani=klasor / "kira.db", model=model_yolu, kaynak_veri=veri_yolu, gercek_veri=None)
     return {"ayarlar": ayarlar, "veri": veri, "model": model}
 
 

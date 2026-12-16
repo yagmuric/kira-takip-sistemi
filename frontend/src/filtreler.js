@@ -2,7 +2,10 @@
 // birebir aynıdır; böylece liste sayfası sorguyu olduğu gibi /ilanlar uç noktasına iletir.
 // Faydası: arama bağlantısı paylaşılabilir, sayfa yenilenince ve geri tuşunda filtreler korunur.
 
-export const COKLU_FILTRELER = ["ilce", "ev_tipi", "oda_sayisi", "isitma", "uyari"];
+export const COKLU_FILTRELER = ["kaynak", "ilce", "ev_tipi", "oda_sayisi", "isitma", "uyari"];
+
+// gercek: elle derlenen gerçek ilan · sentetik: modeli geliştirmek için üretilmiş örnek ilan
+export const KAYNAK_ADLARI = { gercek: "Gerçek ilanlar", sentetik: "Örnek (sentetik) ilanlar" };
 export const EVET_HAYIR_FILTRELERI = [
   { anahtar: "esyali", ad: "Eşyalı" },
   { anahtar: "asansor", ad: "Asansör" },

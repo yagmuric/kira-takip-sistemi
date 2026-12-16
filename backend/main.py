@@ -57,7 +57,7 @@ def _satir_ozellikleri(satir: sqlite3.Row) -> dict:
 def _ilan_ozet(satir: sqlite3.Row) -> s.IlanOzet:
     d = _satir_ozellikleri(satir)
     return s.IlanOzet(**{k: d[k] for k in config.TUM_SUTUNLAR},
-                      tahmini_adil_kira=_yuvarla(d["tahmini_adil_kira"]),
+                      kaynak=d["kaynak"], tahmini_adil_kira=_yuvarla(d["tahmini_adil_kira"]),
                       uyari=_uyari(d["uyari"], d["fark_yuzde"]))
 
 
@@ -70,7 +70,7 @@ def uygulama_olustur(ayarlar: Ayarlar | None = None) -> FastAPI:
         servis = TahminServisi(ayarlar.model, ayarlar.model_bilgi, arka_plan)
         baglanti = vt.baglan(ayarlar.veritabani)
         app.state.servis, app.state.baglanti = servis, baglanti
-        app.state.veritabani_islemi = vt.hazirla(baglanti, ayarlar.kaynak_veri, servis)
+        app.state.veritabani_islemi = vt.hazirla(baglanti, ayarlar.kaynak_veri, servis, ayarlar.gercek_veri)
         yield
         baglanti.close()
 
@@ -103,6 +103,7 @@ def uygulama_olustur(ayarlar: Ayarlar | None = None) -> FastAPI:
             durum="hazir", model=servis.model_adi, ilan_sayisi=ozet["satir"]["n"],
             hata_payi_yuzde=round(servis.hata_payi_yuzde, 2),
             uyari_dagilimi={SINIF_KODLARI[k]: v for k, v in sorted(ozet["uyari_sayilari"].items())},
+            kaynak_dagilimi=ozet["kaynak_sayilari"],
         )
 
     @app.get("/secenekler", response_model=s.Secenekler, summary="Filtre ekranı için seçenekler")
@@ -120,6 +121,7 @@ def uygulama_olustur(ayarlar: Ayarlar | None = None) -> FastAPI:
             siralamalar=list(vt.SIRALAMALAR), kira_araligi=(r["min_kira"], r["max_kira"]),
             m2_araligi=(r["min_m2"], r["max_m2"]),
             uyari_esikleri={"sari": config.UYARI_ESIGI_SARI, "kirmizi": config.UYARI_ESIGI_KIRMIZI},
+            kaynak_sayilari={k: ozet["kaynak_sayilari"].get(k, 0) for k in vt.KAYNAKLAR},
         )
 
     @app.get("/ilanlar", response_model=s.IlanListesi, summary="İlanları filtrele ve listele")
@@ -131,6 +133,7 @@ def uygulama_olustur(ayarlar: Ayarlar | None = None) -> FastAPI:
         oda_sayisi: Annotated[list[s.OdaSayisi] | None, Query()] = None,
         isitma: Annotated[list[s.Isitma] | None, Query()] = None,
         uyari: Annotated[list[s.UyariKodu] | None, Query(description="uygun / biraz_yuksek / yuksek")] = None,
+        kaynak: Annotated[list[s.Kaynak] | None, Query(description="gercek / sentetik")] = None,
         min_kira: Annotated[int | None, Query(ge=0)] = None,
         max_kira: Annotated[int | None, Query(ge=0)] = None,
         min_m2: Annotated[int | None, Query(ge=0)] = None,
@@ -149,7 +152,7 @@ def uygulama_olustur(ayarlar: Ayarlar | None = None) -> FastAPI:
             raise HTTPException(422, f"Geçersiz sıralama. Seçenekler: {', '.join(vt.SIRALAMALAR)}")
         f = vt.IlanFiltresi(
             il=il, ilce=ilce or [], ev_tipi=ev_tipi or [], oda_sayisi=oda_sayisi or [], isitma=isitma or [],
-            uyari=[SINIF_KODLARI.index(u) for u in (uyari or [])],
+            uyari=[SINIF_KODLARI.index(u) for u in (uyari or [])], kaynak=kaynak or [],
             min_kira=min_kira, max_kira=max_kira, min_m2=min_m2, max_m2=max_m2, max_bina_yasi=max_bina_yasi,
             asansor=asansor, otopark=otopark, esyali=esyali, site_icerisinde=site_icerisinde, balkon=balkon,
             siralama=siralama, sayfa=sayfa, sayfa_boyutu=sayfa_boyutu,

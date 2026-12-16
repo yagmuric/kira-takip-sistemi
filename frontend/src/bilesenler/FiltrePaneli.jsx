@@ -2,6 +2,7 @@ import { useEffect, useId, useState } from "react";
 import { UYARI_STILI } from "./UyariRozeti.jsx";
 import {
   EVET_HAYIR_FILTRELERI,
+  KAYNAK_ADLARI,
   aktifFiltreSayisi,
   cokluDegistir,
   filtreleriTemizle,
@@ -118,6 +119,16 @@ export default function FiltrePaneli({ params, setParams, secenekler }) {
           </button>
         )}
       </div>
+
+      <Bolum baslik="İlan kaynağı">
+        <div className="flex flex-wrap gap-1.5">
+          {Object.entries(KAYNAK_ADLARI).map(([kod, ad]) => (
+            <Cip key={kod} secili={secili("kaynak", kod)} onClick={() => coklu("kaynak", kod)}>
+              {ad} <span className="text-xs text-metin-ikincil tabular">({(secenekler.kaynak_sayilari?.[kod] ?? 0).toLocaleString("tr-TR")})</span>
+            </Cip>
+          ))}
+        </div>
+      </Bolum>
 
       <Bolum baslik="Konum">
         <label className="sr-only" htmlFor="il-sec">

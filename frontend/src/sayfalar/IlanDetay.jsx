@@ -3,6 +3,7 @@ import { api } from "../api.js";
 import { useApi } from "../kancalar.js";
 import FiyatOzeti from "../bilesenler/FiyatOzeti.jsx";
 import NedenBuFiyat from "../bilesenler/NedenBuFiyat.jsx";
+import KaynakRozeti from "../bilesenler/KaynakRozeti.jsx";
 import { HataKutusu, Yukleniyor } from "../bilesenler/Durumlar.jsx";
 import { binaYasiMetni, katMetni } from "../bicim.js";
 
@@ -60,12 +61,18 @@ export default function IlanDetay() {
     <article>
       {geri}
       <header className="mb-4">
+        <KaynakRozeti kaynak={ilan.kaynak} className="mb-2" />
         <p className="text-sm text-metin-ikincil">
           {ilan.ilce}, {ilan.il} · İlan no {ilan.ilan_id}
         </p>
         <h1 className="text-2xl font-bold">
           {ilan.oda_sayisi} {ilan.ev_tipi} · {ilan.brut_m2} m²
         </h1>
+        <p className="mt-1 text-sm text-metin-ikincil">
+          {ilan.kaynak === "gercek"
+            ? "Kaynak: sahibinden.com (Aralık 2026), elle derlendi. Model bu ilanı eğitimde görmedi; tahmin modelin gerçek bir sınavıdır."
+            : "Örnek ilan: modeli geliştirmek için üretilmiş sentetik veridir."}
+        </p>
       </header>
 
       <div className="grid gap-4 lg:grid-cols-[1fr_20rem]">

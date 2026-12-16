@@ -26,7 +26,8 @@ def ayarlar(tmp_path_factory):
     (klasor / "kira_modeli_bilgi.json").write_text(json.dumps({
         "model": "Doğrusal regresyon (log, Huber)", "egitim_tarihi": "test", "egitim_ilan_sayisi": 300,
         "test_metrikleri": {"MAPE_adil": 6.5}}), encoding="utf-8")
-    return Ayarlar(veritabani=klasor / "kira.db", model=klasor / "kira_modeli.joblib", kaynak_veri=veri_yolu)
+    return Ayarlar(veritabani=klasor / "kira.db", model=klasor / "kira_modeli.joblib", kaynak_veri=veri_yolu,
+                   gercek_veri=None)
 
 
 def _arayuz(tmp_path):

@@ -34,6 +34,16 @@ describe("IlanKarti", () => {
   });
 });
 
+describe("KaynakRozeti", () => {
+  it("gerçek ilan kartında rozet görünür, sentetikte görünmez", () => {
+    const { unmount } = render(<IlanKarti ilan={{ ...ilan, kaynak: "gercek" }} />, { wrapper: MemoryRouter });
+    expect(screen.getByText("Gerçek ilan")).toBeInTheDocument();
+    unmount();
+    render(<IlanKarti ilan={{ ...ilan, kaynak: "sentetik" }} />, { wrapper: MemoryRouter });
+    expect(screen.queryByText("Gerçek ilan")).not.toBeInTheDocument();
+  });
+});
+
 describe("NedenBuFiyat", () => {
   it("başlangıç, katkılar ve sonucu sırayla listeler", () => {
     const aciklama = {

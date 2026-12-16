@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import UyariRozeti from "./UyariRozeti.jsx";
+import KaynakRozeti from "./KaynakRozeti.jsx";
 import { binaYasiMetni, katMetni, tl } from "../bicim.js";
 
 const OZELLIK_ETIKETLERI = [
@@ -18,6 +19,7 @@ export default function IlanKarti({ ilan }) {
     >
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
+          <KaynakRozeti kaynak={ilan.kaynak} className="mb-1.5" />
           <h3 className="font-semibold text-metin group-hover:text-marka">
             {ilan.oda_sayisi} {ilan.ev_tipi} · {ilan.brut_m2} m²
           </h3>

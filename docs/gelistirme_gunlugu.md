@@ -293,3 +293,11 @@ Her çalışma gününde yapılanlar, alınan kararlar ve test sonuçları. Rapo
 - 3 yeni test (API ve arayüz tek adresten, klasör dışına erişim engeli, arayüz yoksa açıklayıcı mesaj).
 - Canlıya alındı (13 Aralık 2026): https://adil-kira.onrender.com — Render ücretsiz planı, Docker; ilk kurulum 1 dk 11 sn. Canlıda sağlık kontrolü, ilan listesi, ilan detayı ve /tahmin uç noktası doğrulandı.
 - Rapora 8.4 "Canlı ortam" alt bölümü eklendi; rapor ve slaytlardaki test sayısı 140'a (123 pytest + 17 Vitest) güncellendi; kapanış, arayüz ve test slaytlarına canlı adres eklendi.
+
+### Ek — Gerçek ilanlar sitede (16 Aralık 2026)
+- Elle derlenen 31 gerçek Çanakkale ilanı, 4000 sentetik ilanla birlikte sitede gösteriliyor. Veritabanına `kaynak` sütunu (gercek / sentetik) eklendi; API'de `kaynak` filtresi var, varsayılan sıralamada gerçek ilanlar önce geliyor.
+- Kaynak sitedeki ilan numaraları dışarı verilmiyor; gerçek ilanlara site içinde 900001'den başlayan yeni numaralar veriliyor. Satıcı adı ve telefon zaten dönüştürücüde alınmıyor.
+- Model eğitimi değişmedi: gerçek ilanlar yalnızca gösteriliyor, sınav seti olarak kalıyor. Sitede görünen uyarı dağılımı (19 Uygun / 3 Biraz yüksek / 9 Yüksek) Bölüm 10'daki değerlendirmeyle aynı.
+- Arayüz: ilan kartında ve detayda "Gerçek ilan" rozeti, detayda kaynak açıklaması, filtre panelinde "İlan kaynağı" seçimi, liste üstünde "ilanların çoğu sentetiktir" notu ve gerçek ilanlara tek tıkla geçiş.
+- Veritabanı artık model sürümü yanında kaynak dosyaların imzasını da saklıyor; gerçek ilan dosyası değişince tablo kendiliğinden yeniden kuruluyor. Eski şemadaki veritabanı da otomatik yenileniyor.
+- Testler: 8 yeni backend testi (iki kaynak, sıralama, filtre, numara gizleme, tahmin tutarlılığı, dosya değişince yenileme, dosya yoksa, eski şema) ve 1 arayüz testi. Toplam 131 pytest + 18 Vitest = 149.
