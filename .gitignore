@@ -25,3 +25,6 @@ data/kira.db
 
 # Kopyalanan ilan metinleri (satıcı adı/telefon içerebilir, paylaşılmaz)
 data/raw/ilan_metinleri.txt
+
+# Rapor çıktıları (paylaşılmaz; çevrimiçi rapordan dışa aktarılır)
+docs/rapor/

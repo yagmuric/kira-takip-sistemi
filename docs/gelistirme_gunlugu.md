@@ -301,3 +301,4 @@ Her çalışma gününde yapılanlar, alınan kararlar ve test sonuçları. Rapo
 - Arayüz: ilan kartında ve detayda "Gerçek ilan" rozeti, detayda kaynak açıklaması, filtre panelinde "İlan kaynağı" seçimi, liste üstünde "ilanların çoğu sentetiktir" notu ve gerçek ilanlara tek tıkla geçiş.
 - Veritabanı artık model sürümü yanında kaynak dosyaların imzasını da saklıyor; gerçek ilan dosyası değişince tablo kendiliğinden yeniden kuruluyor. Eski şemadaki veritabanı da otomatik yenileniyor.
 - Testler: 8 yeni backend testi (iki kaynak, sıralama, filtre, numara gizleme, tahmin tutarlılığı, dosya değişince yenileme, dosya yoksa, eski şema) ve 1 arayüz testi. Toplam 131 pytest + 18 Vitest = 149.
+- Rapor güncellendi (17 Aralık 2026): 8.5 "Gerçek ilanların sitede gösterilmesi" eklendi; test sayıları 149 (131 backend/ML + 18 arayüz) yapıldı, test tablosunda Backend 41, Arayüz 18. PDF yeniden dışa aktarıldı (A4, 26 sayfa).
